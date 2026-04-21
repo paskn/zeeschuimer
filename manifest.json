@@ -51,7 +51,9 @@
       "modules/threads.js",
       "modules/pinterest.js",
       "modules/rednote.js",
-      "modules/rednote-comments.js"
+      "modules/rednote-comments.js",
+      "modules/youtube-shorts.js",
+      "modules/youtube-shorts-comments.js"
     ]
   }
 }
